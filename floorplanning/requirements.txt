@@ -1,0 +1,12 @@
+# Same numerical stack as graph-drawing-AMA's .venv-fa2 (Python 3.12)
+networkx==3.7
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+torch==2.15.0
+# Jordi's FloorSet reader (tools/floorset) and what it imports
+pyyaml==6.0.3
+portion==2.4.2
+rportion==0.2.0
+# install with --no-deps (its full dependency list is the whole floorplanner):
+#   uv pip install --no-deps "cpupc @ git+https://github.com/jordicf/CPUPC@ac19efebc9ca633957d970e834781d891f89b9d1"

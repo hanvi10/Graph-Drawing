@@ -5,7 +5,7 @@ Downloads the same graph dataset used
 "Graph Drawing using Edge Relaxation".
 
 HOW TO RUN:
-    python3 scripts/download_dataset.py      (from the project root)
+    .venv-fa2/bin/python graph_drawing/scripts/download_dataset.py      (from the repo root)
 
 WHAT IT DOES:
     1. Asks the Netzschleuder website for a list of all available graphs.

@@ -23,7 +23,7 @@ so layouts computed on an earlier run are reused (and the single renders and
 comparison panels always show the same layout).
 
 HOW TO RUN:
-    ./.venv-fa2/bin/python scripts/make_renders.py --workers 6      (from the project root)
+    .venv-fa2/bin/python graph_drawing/scripts/make_renders.py --workers 6      (from the repo root)
 """
 
 import argparse

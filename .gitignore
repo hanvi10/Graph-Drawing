@@ -5,3 +5,7 @@ __pycache__/
 .venv/
 venv/
 .venv*/
+
+# floorplanning: FloorSet data is downloaded, outputs are regenerated
+floorplanning/data/
+floorplanning/output/
